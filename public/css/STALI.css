@@ -1,0 +1,45 @@
+.mobile-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 100%;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease-in-out;
+  z-index: 999;
+  direction: rtl;
+  padding: 20px;
+}
+
+/* قائمة داخلية */
+.mobile-menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* روابط رئيسية */
+.mobile-menu ul li > a {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* روابط فرعية */
+.mobile-menu ul li ul {
+  padding-right: 15px;
+  margin-top: 5px;
+  border-right: 2px solid #eee;
+}
+
+.mobile-menu ul li ul li a {
+  font-weight: normal;
+  font-size: 14px;
+  padding: 6px 0;
+  border: none;
+}
